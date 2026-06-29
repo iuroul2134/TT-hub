@@ -1,5 +1,41 @@
 # TT-Hub
 
-TT-Hub Windows installer releases are published from this repository's GitHub Releases page.
+TT-Hub 是一个本地优先的自媒体运营工作台，用来把账号同步、内容数据、热点观察、脚本沉淀、提示词、书签、待办和基金持仓参考放到同一个桌面软件里管理。
 
-The installer is attached as a release asset instead of being committed to git history.
+## 核心功能
+
+- 账号同步：支持视频号，并已接入抖音、小红书扫码登录同步链路。
+- 数据看板：汇总账号、作品、直播、互动率、同步状态和明细数据。
+- 热点速览：聚合公开热点源，首页每 5 分钟刷新一次。
+- 自媒体工具：管理直播脚本、口播脚本、评论区互动参考和对标账号。
+- 效率工具：剪藏、待办、AI 提示词库、网页书签，支持常用浏览器书签导入。
+- 基金参考：保存基金持仓，并结合公开行情/市场事件做实时参考估算。
+- 本地数据：用户数据默认保存在本机，不随安装包发布。
+
+## 下载与安装
+
+当前版本：`v1.0.0`
+
+Windows 安装包在 Release 页面下载：
+
+[下载 TT-Hub-Setup-1.0.0-win-x64.exe](https://github.com/iuroul2134/TT-hub/releases/download/v1.0.0/TT-Hub-Setup-1.0.0-win-x64.exe)
+
+文件校验：
+
+```text
+SHA256: 59FA92B5D4D1EA3643EC89D79A87CB651BB9EB00AF17F0BE92B36B29E5EF7AEC
+```
+
+## 隐私说明
+
+本仓库发布的是软件安装包，不包含作者本机的私人数据。上传前已重新打包并检查，Release 附件不包含：
+
+- 本机 AppData 数据目录
+- 账号缓存、Cookie、扫码登录状态、浏览器 Profile
+- 每日快照、账号明细、书签、提示词、基金持仓、待办等用户数据
+
+TT-Hub 的设计目标是本地优先：你的运营数据、同步缓存和个人资料默认留在自己的电脑里。
+
+## 说明
+
+TT-Hub 仍在快速迭代中。不同平台后台接口会调整，扫码登录和数据同步能力会随平台变化继续优化。
